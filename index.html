@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro Laboral - Entrada / Salida con Foto</title>
+    <link rel="stylesheet" href="styles.css"> <!-- Enlace al archivo CSS externo -->
+</head>
+<body>
+    <div class="container">
+        <h1>📋 SISTEMA REGISTRO LABORAL</h1>
+        <div class="sub">✅ Hora de entrada / salida · Foto por empleado · ID único</div>
+      
+        <div class="dashboard">
+          <!-- CARD 1: REGISTRAR EMPLEADO + FOTO -->
+          <div class="card">
+            <h2>📸 Registrar nuevo empleado</h2>
+            <div class="form-group">
+              <label for="empName">👤 Nombre completo</label>
+              <input type="text" id="empName" placeholder="Ej: Ana Rodríguez" autocomplete="off">
+            </div>
+      
+            <div class="photo-section">
+              <video id="videoCam" autoplay muted playsinline></video>
+              <div class="flex-btns">
+                <button type="button" id="takePhotoBtn" class="btn-secondary">📷 Tomar foto</button>
+                <button type="button" id="resetPhotoBtn" class="btn-outline">⟳ Reiniciar foto</button>
+              </div>
+              <div class="photo-preview" id="photoPreviewArea">
+                <span class="placeholder-text">📸 Vista previa</span>
+              </div>
+            </div>
+      
+            <button id="registerEmployeeBtn" class="btn-primary">✅ Registrar empleado + Asignar ID</button>
+            <div id="registerMsg" class="message" style="display: none;"></div>
+          </div>
+      
+          <!-- CARD 2: REGISTRO HORARIO (ENTRADA / SALIDA) POR ID -->
+          <div class="card">
+            <h2>⏱️ Registrar Entrada / Salida</h2>
+            <div class="form-group">
+              <label for="employeeSelect">🆙 Seleccionar empleado (ID - Nombre)</label>
+              <select id="employeeSelect" aria-label="Seleccionar empleado">
+                <option value="">-- Elige un empleado --</option>
+              </select>
+            </div>
+            <div class="flex-btns justify-between">
+              <button id="checkInBtn" class="btn-checkin">🟢 Registrar ENTRADA</button>
+              <button id="checkOutBtn" class="btn-checkout">🔴 Registrar SALIDA</button>
+            </div>
+            <div id="timeMsg" class="message" style="display: none;"></div>
+            <div class="info-note">
+              💡 La hora se registra automáticamente con fecha y hora actual
+            </div>
+          </div>
+        </div>
+      
+        <!-- TABLA DE EMPLEADOS REGISTRADOS -->
+        <div class="card card-mb">
+          <h2>📇 Empleados registrados (con foto)</h2>
+          <div class="table-wrapper">
+            <table id="employeesTable">
+              <thead>
+                <tr><th>ID</th><th>Nombre</th><th>Foto</th><th>Registro</th></tr>
+              </thead>
+              <tbody id="employeesTbody">
+                <tr><td colspan="4">Cargando empleados...</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="actions-row">
+            <button id="clearAllEmployeesBtn" class="btn-danger">⚠️ Eliminar TODOS los empleados</button>
+          </div>
+        </div>
+      
+        <!-- REGISTROS DE HORARIO (ENTRADA/SALIDA) -->
+        <div class="card">
+          <h2>📋 Historial de registros (entrada / salida)</h2>
+          <div class="table-wrapper">
+            <table id="recordsTable">
+              <thead>
+                <tr><th>ID Registro</th><th>Empleado ID</th><th>Nombre</th><th>Tipo</th><th>Fecha y Hora</th></tr>
+              </thead>
+              <tbody id="recordsTbody">
+                <tr><td colspan="5">No hay registros aún</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="actions-row">
+            <button id="clearAllRecordsBtn" class="btn-outline">🗑️ Limpiar todo el historial</button>
+          </div>
+        </div>
+        <footer>
+          Sistema laboral con foto | Los datos se guardan en tu navegador (localStorage)
+        </footer>
+      </div>
+      
+      <script src="script.js"></script>
+</body>
+</html>

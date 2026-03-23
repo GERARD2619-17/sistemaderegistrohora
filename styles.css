@@ -1,0 +1,265 @@
+* {
+    box-sizing: border-box;
+    font-family: system-ui, 'Segoe UI', 'Roboto', sans-serif;
+  }
+  
+  body {
+    background: #f0f4f8;
+    margin: 0;
+    padding: 20px;
+  }
+  
+  .container {
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+  
+  h1 {
+    font-size: 1.8rem;
+    color: #1e2a3e;
+    text-align: center;
+    margin-bottom: 0.5rem;
+  }
+  
+  .sub {
+    text-align: center;
+    color: #2c3e66;
+    margin-bottom: 2rem;
+    font-weight: 500;
+  }
+  
+  /* Cards layout */
+  .dashboard {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-bottom: 32px;
+  }
+  
+  .card {
+    background: white;
+    border-radius: 28px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+    padding: 1.5rem;
+    flex: 1 1 400px;
+    transition: 0.2s;
+    border: 1px solid #e2edf2;
+  }
+  
+  .card-mb {
+    margin-bottom: 24px;
+  }
+  
+  .card h2 {
+    margin-top: 0;
+    font-size: 1.5rem;
+    font-weight: 600;
+    border-left: 5px solid #2c7da0;
+    padding-left: 15px;
+    color: #1e2a3e;
+  }
+  
+  .form-group {
+    margin-bottom: 1.2rem;
+  }
+  
+  label {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 6px;
+    color: #2c3e50;
+  }
+  
+  input, select, button {
+    width: 100%;
+    padding: 10px 14px;
+    border-radius: 60px;
+    border: 1px solid #cbd5e1;
+    font-size: 1rem;
+    transition: 0.2s;
+  }
+  
+  input:focus, select:focus {
+    outline: none;
+    border-color: #2c7da0;
+    box-shadow: 0 0 0 3px rgba(44,125,160,0.2);
+  }
+  
+  button {
+    background: #2c7da0;
+    color: white;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: 0.2s;
+  }
+  
+  button:hover {
+    background: #1f5e7a;
+    transform: scale(0.98);
+  }
+  
+  .btn-primary {
+    background: #2c7da0;
+  }
+  
+  .btn-secondary {
+    background: #3b6e5e;
+  }
+  
+  .btn-checkin {
+    background: #2c7da0;
+  }
+  
+  .btn-checkout {
+    background: #e67e22;
+  }
+  
+  .btn-danger {
+    background: #b23c1c;
+  }
+  
+  .btn-outline {
+    background: #eef2f5;
+    color: #1e4663;
+    border: 1px solid #cbd5e1;
+  }
+  
+  .btn-outline:hover {
+    background: #e2e8f0;
+  }
+  
+  .photo-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    background: #f9fbfd;
+    padding: 15px;
+    border-radius: 24px;
+    margin: 15px 0;
+  }
+  
+  video, .photo-preview {
+    width: 100%;
+    max-width: 280px;
+    border-radius: 20px;
+    border: 2px solid #dee4e9;
+    background: #000;
+    object-fit: cover;
+  }
+  
+  .photo-preview {
+    background: #eef2f5;
+    min-height: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .preview-img {
+    max-width: 100%;
+    border-radius: 20px;
+    max-height: 160px;
+  }
+  
+  .placeholder-text {
+    color: #8ba0b5;
+  }
+  
+  .error {
+    color: #c62828;
+  }
+  
+  .flex-btns {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  
+  .justify-between {
+    justify-content: space-between;
+  }
+  
+  .message {
+    background: #e6f7e6;
+    border-left: 5px solid #2e7d32;
+    padding: 10px;
+    border-radius: 16px;
+    margin: 15px 0;
+    font-size: 0.9rem;
+  }
+  
+  .error-msg {
+    background: #ffe6e5;
+    border-left-color: #c62828;
+  }
+  
+  .table-wrapper {
+    overflow-x: auto;
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.85rem;
+    margin-top: 15px;
+    border-radius: 20px;
+    overflow: hidden;
+  }
+  
+  th, td {
+    text-align: left;
+    padding: 12px 8px;
+    border-bottom: 1px solid #e2edf2;
+  }
+  
+  th {
+    background: #eef2fa;
+    font-weight: 600;
+  }
+  
+  .employee-thumb {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    background: #ccc;
+  }
+  
+  .badge {
+    background: #e0f2fe;
+    padding: 4px 10px;
+    border-radius: 60px;
+    font-size: 0.75rem;
+    font-weight: bold;
+  }
+  
+  .actions-row {
+    display: flex;
+    gap: 12px;
+    justify-content: flex-end;
+    margin: 15px 0;
+  }
+  
+  .info-note {
+    margin-top: 12px;
+    font-size: 13px;
+    background: #f8fafc;
+    padding: 8px;
+    border-radius: 20px;
+    text-align: center;
+  }
+  
+  footer {
+    text-align: center;
+    font-size: 0.75rem;
+    color: #5c6f87;
+    margin-top: 30px;
+  }
+  
+  @media (max-width: 750px) {
+    body { padding: 12px; }
+    .card { padding: 1.2rem; }
+  }
